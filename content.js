@@ -133,18 +133,26 @@ window.HOMEPAGE_CONTENT = {
   updates: [
     {
       date: "2026-11",
+      title: { en: "LARES public research prototype", zh: "LARES 公开研究原型" },
+      text: {
+        en: "The Equilibrium Isle project is now accessible online as LARES. Visitors can explore the Singapore baseline map as guests; model-based experiments require an account and API configuration. External validation remains in progress.",
+        zh: "Equilibrium Isle 项目现以 LARES 名称提供在线访问。访客可浏览新加坡基线地图；运行模型实验需要账户与 API 配置。外部验证仍在进行。",
+      },
+    },
+    {
+      date: "2026-11",
       title: { en: "Economic World Model Challenge schedule", zh: "经济世界模型挑战赛日程" },
       text: {
-        en: "The official website lists free registration and schedules Tracks 1–3 to open on 18 November 2026 at 08:00 Hong Kong / Singapore time. I continue to serve as Challenge Coordinator.",
-        zh: "官网已提供免费报名入口，并公布三个赛道将于 2026 年 11 月 18 日香港／新加坡时间 08:00 开启。我继续担任比赛协调人。",
+        en: "The official website has moved to challenge.economic-world-model.com. Free registration is available, and Tracks 1–3 are now scheduled to open in December 2026. I continue to serve as Challenge Coordinator.",
+        zh: "官网已迁移至 challenge.economic-world-model.com，提供免费报名入口；三个赛道现计划于 2026 年 12 月开启。我继续担任比赛协调人。",
       },
     },
     {
       date: "2026-11",
       title: { en: "LEAN-LLM-OPT project website", zh: "LEAN-LLM-OPT 项目网站" },
       text: {
-        en: "The bilingual project website is public, with an interactive workflow explanation and a modeling demo interface. Running new modeling tasks requires the visitor's own local backend, model service, and solver setup.",
-        zh: "双语项目网站已公开，提供交互式建模流程讲解与 Demo 界面。运行新的建模任务需要访客配置自己的本机后端、模型服务和求解环境。",
+        en: "The bilingual project website now includes a browser-based GPT-4.1 modeling demo. Visitors use their own OpenAI API key; generated linear and mixed-integer linear models run with HiGHS in the browser. GPT-OSS mode still requires a local model service and solver setup.",
+        zh: "双语项目网站现提供浏览器内 GPT-4.1 建模演示。访客使用自己的 OpenAI API Key，生成的线性与混合整数线性模型通过浏览器内 HiGHS 求解。GPT-OSS 模式仍需配置本机模型服务与求解环境。",
       },
     },
     {
@@ -237,7 +245,7 @@ window.HOMEPAGE_CONTENT = {
     {
       id: "economic-world-model",
       category: { en: "Economic World Model", zh: "经济世界模型" },
-      title: "Equilibrium Isle",
+      title: "LARES / Equilibrium Isle",
       period: { en: "2026 - present", zh: "2026 年至今" },
       status: { en: "Research in progress", zh: "研究进行中" },
       role: { en: "Project lead", zh: "项目负责人" },
@@ -247,10 +255,11 @@ window.HOMEPAGE_CONTENT = {
           zh: "Equilibrium Isle 研究外生政策变化如何影响新加坡七个区域的租金、通勤条件和居住选择。大语言模型智能体决定迁居地点与比例，确定性程序负责人口守恒、市场更新、收敛检查和过程回放。",
         },
         {
-          en: "The current system supports policy experiments and reproducible local runs. External data calibration, historical backtesting, and out-of-sample validation remain in progress.",
-          zh: "当前系统已经支持政策实验和可复现的本地运行。外部数据校准、历史回测和样本外验证仍在进行。",
+          en: "The system is publicly accessible as the LARES research prototype, with guest access to the baseline map. Running model-based experiments requires an account and API configuration. External data calibration, historical backtesting, and out-of-sample validation remain in progress.",
+          zh: "系统现以 LARES 研究原型的形式公开提供访问，访客可浏览基线地图；运行模型实验需要账户与 API 配置。外部数据校准、历史回测和样本外验证仍在进行。",
         },
       ],
+      links: [{ label: { en: "LARES research prototype", zh: "LARES 研究原型" }, url: "https://lares.oliveholly5.chatgpt.site" }],
       peopleLabel: { en: "Collaborators", zh: "合作者" },
       people: [
         { name: "Prof. Lin William Cong", url: "https://www.linwilliamcong.com/" },
@@ -392,13 +401,13 @@ window.HOMEPAGE_CONTENT = {
   platforms: [
     {
       title: "Economic World Model Challenge",
-      status: { en: "Tracks scheduled to open on 18 November 2026", zh: "赛道计划于 2026 年 11 月 18 日开启" },
+      status: { en: "Tracks scheduled to open in December 2026", zh: "赛道计划于 2026 年 12 月开启" },
       role: { en: "Co-lead; Challenge Coordinator", zh: "共同负责人；比赛协调人" },
       description: {
-        en: "A competition built around economic world models and multi-agent simulation, initiated by GIFTS at NTU, with Nanyang Business School among the partner institutions. Tracks cover DeFi strategy, protocol risk, and city planning. The official website lists free registration and a scheduled opening for all three tracks on 18 November 2026; evaluations have not been reported as completed.",
-        zh: "围绕经济世界模型与多智能体仿真的比赛，由南洋理工大学 GIFTS 发起，南洋理工商学院为合作机构之一。赛道涵盖 DeFi 策略、协议风险与城市规划。官网已提供免费报名入口，三个赛道计划于 2026 年 11 月 18 日开启；尚未公布已完成的评测结果。",
+        en: "A competition built around economic world models and multi-agent simulation, initiated by GIFTS at NTU, with Nanyang Business School among the partner institutions. Tracks cover DeFi strategy, protocol risk, and city planning. The official website lists free registration and a scheduled opening for all three tracks in December 2026; evaluations have not been reported as completed.",
+        zh: "围绕经济世界模型与多智能体仿真的比赛，由南洋理工大学 GIFTS 发起，南洋理工商学院为合作机构之一。赛道涵盖 DeFi 策略、协议风险与城市规划。官网已提供免费报名入口，三个赛道计划于 2026 年 12 月开启；尚未公布已完成的评测结果。",
       },
-      link: { url: "https://adamleopold.github.io/ewm-challenge/", label: { en: "Competition website", zh: "比赛网站" } },
+      link: { url: "https://challenge.economic-world-model.com/", label: { en: "Competition website", zh: "比赛网站" } },
     },
     {
       title: "HoloBit",
