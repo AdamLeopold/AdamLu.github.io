@@ -133,6 +133,14 @@ window.HOMEPAGE_CONTENT = {
   updates: [
     {
       date: "2026-11",
+      title: { en: "HCC-INTENT public demonstration", zh: "HCC-INTENT 公开演示" },
+      text: {
+        en: "A bilingual static demonstration of the patient treatment map and repeat-TACE workbench is now public. It uses fictional patient records and prerecorded responses to illustrate the research workflow; it does not demonstrate clinical validation or a deployed clinical system.",
+        zh: "患者治疗地图与重复 TACE 工作台的双语静态演示现已公开，使用虚构患者记录和预设响应展示研究流程，不代表已完成临床验证或已部署临床系统。",
+      },
+    },
+    {
+      date: "2026-11",
       title: { en: "LARES public research prototype", zh: "LARES 公开研究原型" },
       text: {
         en: "The Equilibrium Isle project is now accessible online as LARES. Visitors can explore the Singapore baseline map as guests; model-based experiments require an account and API configuration. External validation remains in progress.",
@@ -226,7 +234,6 @@ window.HOMEPAGE_CONTENT = {
     links: [
       { label: { en: "Project website", zh: "项目网站" }, url: "https://adamleopold.github.io/AdamLu.github.io/lean-llm-opt/" },
       { label: { en: "Paper", zh: "论文" }, url: "https://arxiv.org/abs/2601.09635" },
-      { label: { en: "Code and data", zh: "代码与数据" }, url: "https://github.com/CoraLiang01/lean-llm-opt" },
       { label: { en: "Status source", zh: "状态来源" }, url: "https://rzhu.github.io/pub.html" },
     ],
     image: {
@@ -305,6 +312,7 @@ window.HOMEPAGE_CONTENT = {
           zh: "BIOAGENT 提供研究工作台，HCC-INTENT 是其中的肝细胞癌研究分支。临床标注、治理审查和外部验证仍在进行。",
         },
       ],
+      links: [{ label: { en: "Public demonstration (fictional patients)", zh: "公开演示（虚构患者）" }, url: "https://adamleopold.github.io/hcc-intent-demo/" }],
       image: {
         src: "assets/hcc-intent-framework.png",
         width: 2200,
