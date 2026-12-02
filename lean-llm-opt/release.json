@@ -2,11 +2,11 @@
   "format": "lean-llm-opt-static-v1",
   "deployment": "static",
   "demo": "in-browser-gpt-4.1-highs+visitor-local-gpt-oss",
-  "builtAt": "2026-11-21T15:27:33.408Z",
+  "builtAt": "2026-12-02T01:27:24.231Z",
   "runtimeFileCount": 104,
   "fileCount": 110,
-  "payloadBytes": 116724023,
-  "totalBytes": 116741898,
+  "payloadBytes": 116723896,
+  "totalBytes": 116741771,
   "hashAlgorithm": "sha256",
   "files": {
     ".nojekyll": {
@@ -374,12 +374,12 @@
       "sha256": "da99bc2b3e9670f5daa99236d0c4069dc4e813ea67cd5d570093d4e2dd221bfc"
     },
     "data/research.json": {
-      "bytes": 14001,
-      "sha256": "100a89ed758228eeefd4038a552fa37ac0622124d2a53799526c6e5aad726095"
+      "bytes": 13978,
+      "sha256": "3277688aba3c35b1361274bb89d3f70c89d7fc2ba698f6cc63c9d5889449d23d"
     },
     "data/SOURCES.md": {
-      "bytes": 6749,
-      "sha256": "2cf78c19cbb6249b058580d70394ca7c523ce4480a9de32aa1e91fc20093347c"
+      "bytes": 6695,
+      "sha256": "ed349e18fba5f4f049bd69e4fe57126806dbe61c3180983f86edf036ca08a002"
     },
     "demo/browser-runtime.js": {
       "bytes": 54843,
@@ -426,8 +426,8 @@
       "sha256": "be45ceaa2b552573403b37d5c9e4766238acb2e6868f3dc4fdbbab07e0f53b83"
     },
     "index.html": {
-      "bytes": 28825,
-      "sha256": "2805e7e12acc6eca895f10372a86c03f501db303ca721f35a322ac8a54f80884"
+      "bytes": 28775,
+      "sha256": "b86a5486006ae9d4fa4da10ced2c589a59dfae918924cf8b53a17e80016b90b8"
     },
     "media/lean-llm-opt-demo-en.jpg": {
       "bytes": 86589,

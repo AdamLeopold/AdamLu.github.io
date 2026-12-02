@@ -2,8 +2,8 @@
   "paper": {
     "title": "Large-Scale Optimization Model Auto-Formulation: Harnessing LLM Flexibility via Structured Workflow",
     "authors": ["Kuo Liang", "Yuhang Lu", "Jianming Mao", "Shuyi Sun", "Chunwei Yang", "Congcong Zeng", "Xiao Jin", "Hanzhang Qin", "Ruihao Zhu", "Chung-Piaw Teo"],
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329027",
-    "citation": "Kuo Liang, Yuhang Lu, Jianming Mao, Shuyi Sun, Chunwei Yang, Congcong Zeng, Xiao Jin, Hanzhang Qin, Ruihao Zhu, and Chung-Piaw Teo. Large-Scale Optimization Model Auto-Formulation: Harnessing LLM Flexibility via Structured Workflow. SSRN 5329027."
+    "url": "https://arxiv.org/abs/2601.09635",
+    "citation": "Kuo Liang, Yuhang Lu, Jianming Mao, Shuyi Sun, Chunwei Yang, Congcong Zeng, Xiao Jin, Hanzhang Qin, Ruihao Zhu, and Chung-Piaw Teo. Large-Scale Optimization Model Auto-Formulation: Harnessing LLM Flexibility via Structured Workflow. arXiv:2601.09635."
   },
   "repository": "https://github.com/CoraLiang01/lean-llm-opt",
   "studies": {

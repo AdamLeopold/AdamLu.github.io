@@ -4,7 +4,7 @@
 
 This document describes the datasets, metrics, and sources used by the website. The public-result snapshot is dated 2026-11-02. Chart values are maintained in [research.json](research.json).
 
-[论文 / Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329027) · [官方仓库 / Repository](https://github.com/CoraLiang01/lean-llm-opt)
+[论文 / Paper](https://arxiv.org/abs/2601.09635) · [官方仓库 / Repository](https://github.com/CoraLiang01/lean-llm-opt)
 
 ## 实验范围 / Evaluation scope
 
@@ -15,7 +15,7 @@ This document describes the datasets, metrics, and sources used by the website. 
 | 组件设置 / Component configurations | 101 个原始问题上的 RAG Only 与 Few-shot Only 独立运行 / Separate RAG Only and Few-shot Only runs on the 101 original problems | [RAG Only](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/rag_only_1018-4.1/automatic/summary.csv) · [Few-shot Only](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/few_shot_only_1018-4.1/automatic/summary.csv) |
 | 参数扰动 / Parameter perturbations | 101 个问题 × 3 个数据种子，共 303 个数值变体 / 101 problems × 3 data seeds, producing 303 variants | [总体 / Overall](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/perturbation_303/summary.csv) · [按种子 / By seed](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/perturbation_303/accuracy_by_seed.csv) · [按类型 / By type](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/perturbation_303/accuracy_by_problem_type.csv) |
 | 结构修复 / Structural repair | 同一组 36 个结构变体的修复前后比较 / Paired before-and-after evaluation on 36 structural variants | [GPT-4.1](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/variants_fallback_gpt41/summary.csv) · [gpt-oss-20B](https://github.com/CoraLiang01/lean-llm-opt/blob/main/outputs/variants_fallback_gpt_oss_20b/summary.csv) |
-| 航空收益管理 / Airline revenue management | 模拟航空网络中的容量分配与网络规划；比例来自研究稿件 / Simulated capacity-allocation and network-planning cases, with rates reported in the manuscript | [论文 / Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329027) · [案例数据与说明 / Case data and documentation](https://github.com/CoraLiang01/lean-llm-opt/tree/main/Test_Dataset/Air_NRM) |
+| 航空收益管理 / Airline revenue management | 模拟航空网络中的容量分配与网络规划；比例来自研究稿件 / Simulated capacity-allocation and network-planning cases, with rates reported in the manuscript | [论文 / Paper](https://arxiv.org/abs/2601.09635) · [案例数据与说明 / Case data and documentation](https://github.com/CoraLiang01/lean-llm-opt/tree/main/Test_Dataset/Air_NRM) |
 
 每项实验的模型级来源链接见图表下方及 `research.json` 的 `sources` 字段。组件设置与完整框架采用各自的运行配置；gpt-oss 的两种组件设置使用不同服务版本。
 
