@@ -2,11 +2,11 @@
   "format": "lean-llm-opt-static-v1",
   "deployment": "static",
   "demo": "in-browser-gpt-4.1-highs+visitor-local-gpt-oss",
-  "builtAt": "2026-12-02T01:27:24.231Z",
+  "builtAt": "2026-12-03T08:16:21.379Z",
   "runtimeFileCount": 104,
   "fileCount": 110,
-  "payloadBytes": 116723896,
-  "totalBytes": 116741771,
+  "payloadBytes": 110890670,
+  "totalBytes": 110908545,
   "hashAlgorithm": "sha256",
   "files": {
     ".nojekyll": {
@@ -434,16 +434,16 @@
       "sha256": "9df9b430adddcb19f0e5c306d33df751b8dec90dac8e2549f49a1f8c794d9685"
     },
     "media/lean-llm-opt-demo-en.mp4": {
-      "bytes": 53740271,
-      "sha256": "695ff5c83355386b1f6c25cf3ebbf2af4f48c92bc070c08a8b1445eaa53ee016"
+      "bytes": 50992946,
+      "sha256": "377eafad3107b8be4e5579c955aa02e3089f21d0d729677cb0698b652d95636f"
     },
     "media/lean-llm-opt-demo-zh.jpg": {
       "bytes": 88973,
       "sha256": "17baf0a73668d1d4b14c2f078fe6ef0acd92bb94d45a2ac9ada40c8277a273e5"
     },
     "media/lean-llm-opt-demo-zh.mp4": {
-      "bytes": 55768330,
-      "sha256": "c476dd4836dc8a331271f78dccd3979634edeadaca26f034baddf4f215816a2b"
+      "bytes": 52682429,
+      "sha256": "a622588d92ed3bd581afedf154d0af6e39f413dbbd5ef44272967747df1b17f5"
     }
   }
 }
